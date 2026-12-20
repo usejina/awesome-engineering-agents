@@ -118,6 +118,7 @@
 - [Komment](https://komment.ai) - Self-healing wikis.
 - [GenSphere](https://github.com) - Declarative framework for LLM app components.
 - [PrivateGPT](https://github.com) - Interact with your documents using LLMs.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Project Management & Workflow
 - [Maige](https://maige.app) - GitHub issue triage assistant.
